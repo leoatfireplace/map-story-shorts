@@ -1,0 +1,27 @@
+{
+  "title": "The shortcut that moved the map",
+  "format": "9:16",
+  "look": "night",
+  "borders": false,
+  "beats": [
+    { "say": "A ship is leaving London, and it has to reach Mumbai.",
+      "fit": [[-12, 53], [80, 10]],
+      "pin": [{ "at": [-0.1, 51.5], "label": "London" }, { "at": [72.8, 18.9], "label": "Mumbai", "wait": 1 }] },
+    { "say": "Before 1869, the way by sea went down the whole coast of Africa, around the bottom, and back up.",
+      "fit": [[-22, 53], [80, -38]], "year": 1868,
+      "route": [{ "icon": "ship", "color": "orange", "points": [[1.6, 51.2], [-5.5, 48.9], [-10.5, 43.5], [-11, 37], [-18.5, 28], [-19.5, 15], [-13, 4], [0, -8], [11, -24], [16.5, -34.5], [21, -36.2], [31, -32], [38, -25], [42.3, -15], [48, -8], [57, 4], [72.3, 18.6]] }] },
+    { "say": "But look here. One narrow strip of land between two seas.",
+      "at": [32.5, 30.2], "span": 13, "year": 1868,
+      "pin": [{ "at": [31.6, 32.3], "label": "Mediterranean", "color": "teal", "only": true }, { "at": [34.6, 27.3], "label": "Red Sea", "color": "teal", "only": true, "wait": 0.4 }] },
+    { "say": "Workers spent ten years cutting a canal straight through it.",
+      "at": [32.4, 30.6], "span": 5, "year": 1869,
+      "route": [{ "icon": "none", "color": "blue", "label": "Suez Canal", "points": [[32.31, 31.27], [32.31, 30.8], [32.34, 30.45], [32.45, 30.25], [32.56, 29.93]] }] },
+    { "say": "Same ship. Same two cities. The trip is now about 40 percent shorter.",
+      "fit": [[-22, 53], [80, -38]], "year": 1869, "fact": "About 40% shorter",
+      "route": [{ "icon": "ship", "color": "blue", "points": [[1.6, 51.2], [-5.5, 48.9], [-10.3, 43.5], [-10, 37], [-5.8, 35.95], [-1.5, 36.3], [9.5, 37.9], [11.6, 37.2], [16, 35.8], [26, 33.2], [32.3, 31.3], [32.5, 29.9], [34, 27], [38, 21], [42.2, 14.3], [43.3, 12.5], [48, 12.3], [60, 15], [72.3, 18.6]] }] },
+    { "say": "One strip of sand, and the whole map moved.",
+      "at": [32.4, 30.6], "span": 30, "year": 1869,
+      "fill": [{ "country": "Egypt", "color": "yellow" }] }
+  ],
+  "sources": ["Canal opened 17 November 1869: history.com", "London to Bombay about 40 percent: taylorfrancis.com chapter citing Karabell 2004"]
+}
